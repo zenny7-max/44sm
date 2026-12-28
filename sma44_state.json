@@ -1,1 +1,1 @@
-{"last_bar": 1798457400, "forming": [1798455600, -1], "trades": [{"dir": -1, "bar": 1798455600, "state": 2, "stage": 0, "age": 2, "entry": 3611.200048828125, "sl": 3616.699951171875, "tpA": 3605.700146484375, "tpB": 3600.2002441406253, "entry_alerted": true, "inval_alerted": false}]}
+{"last_bar": 1798461000, "forming": [1798455600, -1], "trades": [{"dir": -1, "bar": 1798455600, "state": 2, "stage": 1, "age": 6, "entry": 3611.200048828125, "sl": 3611.200048828125, "tpA": 3605.700146484375, "tpB": 3600.2002441406253, "entry_alerted": true, "inval_alerted": false}]}
